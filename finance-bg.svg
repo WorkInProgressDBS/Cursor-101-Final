@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#eef5fb"/>
+  <!-- Dollar signs pattern -->
+  <text x="30"  y="60"  font-size="40" fill="#c5ddf0" font-family="Arial">$</text>
+  <text x="120" y="40"  font-size="28" fill="#d0e8f5" font-family="Arial">%</text>
+  <text x="200" y="70"  font-size="36" fill="#c5ddf0" font-family="Arial">$</text>
+  <text x="300" y="50"  font-size="30" fill="#d0e8f5" font-family="Arial">¢</text>
+  <text x="360" y="80"  font-size="40" fill="#c5ddf0" font-family="Arial">$</text>
+  <text x="60"  y="150" font-size="32" fill="#d0e8f5" font-family="Arial">%</text>
+  <text x="160" y="160" font-size="40" fill="#c5ddf0" font-family="Arial">$</text>
+  <text x="270" y="140" font-size="28" fill="#d0e8f5" font-family="Arial">$</text>
+  <text x="350" y="170" font-size="36" fill="#c5ddf0" font-family="Arial">%</text>
+  <text x="20"  y="250" font-size="36" fill="#c5ddf0" font-family="Arial">$</text>
+  <text x="110" y="270" font-size="28" fill="#d0e8f5" font-family="Arial">¢</text>
+  <text x="220" y="250" font-size="40" fill="#c5ddf0" font-family="Arial">$</text>
+  <text x="320" y="260" font-size="32" fill="#d0e8f5" font-family="Arial">%</text>
+</svg>

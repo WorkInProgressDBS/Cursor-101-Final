@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" width="600" height="160">
+  <!-- Left arrow decoration -->
+  <polygon points="0,80 70,10 70,150" fill="#111"/>
+  <polygon points="15,80 75,20 75,140" fill="#333"/>
+  <!-- Right arrow decoration -->
+  <polygon points="600,80 530,10 530,150" fill="#111"/>
+  <polygon points="585,80 525,20 525,140" fill="#333"/>
+  <!-- Swoosh lines -->
+  <path d="M70,135 Q300,120 530,135" stroke="#111" stroke-width="3" fill="none"/>
+  <path d="M70,145 Q300,130 530,145" stroke="#111" stroke-width="2" fill="none"/>
+  <!-- Main text -->
+  <text x="300" y="72" text-anchor="middle" font-family="Arial Black,Arial" font-size="34" font-weight="900" fill="#111">WE ARE ALWAYS</text>
+  <text x="300" y="114" text-anchor="middle" font-family="Arial Black,Arial" font-size="34" font-weight="900" fill="#111">HAPPY TO SERVE YOU</text>
+</svg>

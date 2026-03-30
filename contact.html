@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Page:    contact.html (Contact Us)
+        Author:  David Smith
+        Course:  Web Design
+        Date:    March 2026
+        Desc:    Contact page – mobile responsive refactor.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a4fa3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>Contact Us | Finance Done The Right Way</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+        <img src="images/bee-logo.svg" alt="Bee Logo" class="logo">
+        <div class="header-text">
+            <div class="header-title">Finance Done The Right Way</div>
+            <div class="header-subtitle">Gotham &nbsp;|&nbsp; BY DAVID SMITH</div>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span class="nav-toggle-icon-open" aria-hidden="true">☰</span>
+            <span class="nav-toggle-icon-close" aria-hidden="true">✕</span>
+        </button>
+    </header>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html"    class="nav-btn">Home</a>
+        <a href="feature1.html" class="nav-btn">Feature Page</a>
+        <a href="contact.html"  class="nav-btn">Contact Us</a>
+    </nav>
+
+    <!-- ========== PAGE CONTENT ========== -->
+    <div class="page-content">
+        <div class="contact-layout">
+
+            <!-- LEFT: Contact information -->
+            <div class="contact-left">
+                <h2 class="contact-heading">Contact Us</h2>
+                <p class="contact-desc">
+                    We are committed to processing your information and talking about your project.
+                    Please feel free to leave a mailing address for further contact if needed.
+                </p>
+
+                <img src="images/bee-logo.svg" alt="Finance Bee"
+                     style="width: 56px; margin-bottom: 18px; opacity: 0.75;">
+
+                <!-- tel: link lets phones auto-dial on tap -->
+                <div class="contact-item">
+                    <span class="contact-icon">&#9993;</span>
+                    <a href="mailto:JohnDoe@teamwebflow.com" style="color: inherit;">JohnDoe@teamwebflow.com</a>
+                </div>
+
+                <div class="contact-item" style="align-items: flex-start;">
+                    <span class="contact-icon">&#127968;</span>
+                    <span>4074 Ebert Summit Suite 375<br>Lake Leonardchester</span>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">&#128222;</span>
+                    <!-- tel: href enables one-tap calling on iPhone & Android -->
+                    <a href="tel:+11236547890" style="color: inherit;">+1 123 654 7890</a>
+                </div>
+            </div>
+
+            <!-- RIGHT: Contact form -->
+            <div class="contact-right">
+
+                <div class="form-group">
+                    <label for="name">Name <span style="color: red;">*</span></label>
+                    <!-- autocomplete hints speed up mobile form entry -->
+                    <input type="text" id="name" placeholder="Your full name"
+                           autocomplete="name" autocapitalize="words">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email <span style="color: red;">*</span></label>
+                    <input type="email" id="email" placeholder="your@email.com"
+                           autocomplete="email" inputmode="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="website">Website</label>
+                    <input type="url" id="website" placeholder="https://yourwebsite.com"
+                           autocomplete="url" inputmode="url">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Write your message here..."></textarea>
+                </div>
+
+                <button class="btn-primary" onclick="submitForm()"
+                        style="width: 100%; font-size: 1.05rem;">
+                    Submit
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="section-spacer" aria-hidden="true"></div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <img src="images/bee-logo.svg" alt="Bee Logo" style="width: 36px;">
+            <div class="footer-social"><span>𝕏</span><span>&#9711;</span><span>&#9654;</span><span>in</span></div>
+        </div>
+        <div class="footer-col">
+            <h4>Our Team</h4>
+            <ul><li>Aria Bennett</li><li>Mateo Alvarez</li><li>Jasper Cole</li><li>Miles Donovan</li><li>Rowan Mitchell</li><li>Ethan Brooks</li><li>Julian Park</li></ul>
+        </div>
+        <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="feature1.html">Income &amp; Savings</a></li>
+                <li><a href="feature2.html">Budget Calculator</a></li>
+                <li><a href="feature3.html">Financial News</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Resources</h4>
+            <ul><li>Blog</li><li>Best Practices</li><li>Support</li><li>Developers</li><li>Resource Library</li></ul>
+        </div>
+        <a href="contact.html" class="footer-contact-btn">CONTACT</a>
+    </footer>
+
+</div>
+<script src="js/main.js"></script>
+<script>
+    function submitForm() {
+        var name    = document.getElementById('name').value.trim();
+        var email   = document.getElementById('email').value.trim();
+        var message = document.getElementById('message').value.trim();
+
+        if (name === '' || email === '') {
+            alert('Please fill in your name and email before submitting.');
+            return;
+        }
+
+        alert('Thank you, ' + name + '! Your message has been received.\nWe will be in touch at ' + email + ' soon.');
+
+        document.getElementById('name').value    = '';
+        document.getElementById('email').value   = '';
+        document.getElementById('website').value = '';
+        document.getElementById('message').value = '';
+    }
+</script>
+</body>
+</html>

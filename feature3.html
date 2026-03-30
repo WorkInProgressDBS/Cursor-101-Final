@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Page:    feature3.html (Feature 3 – Financial News)
+        Author:  David Smith
+        Course:  Web Design
+        Date:    March 2026
+        Desc:    Financial news headlines – mobile responsive refactor.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a4fa3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>Feature 3 – Financial News | Finance Done The Right Way</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+        <img src="images/bee-logo.svg" alt="Bee Logo" class="logo">
+        <div class="header-text">
+            <div class="header-title">Finance Done The Right Way</div>
+            <div class="header-subtitle">Gotham &nbsp;|&nbsp; BY DAVID SMITH</div>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span class="nav-toggle-icon-open" aria-hidden="true">☰</span>
+            <span class="nav-toggle-icon-close" aria-hidden="true">✕</span>
+        </button>
+    </header>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html"    class="nav-btn">Home</a>
+        <a href="feature1.html" class="nav-btn">Feature Page</a>
+        <a href="contact.html"  class="nav-btn">Contact Us</a>
+    </nav>
+
+    <!-- ========== PAGE CONTENT ========== -->
+    <div class="page-content">
+
+        <!-- Feature sub-navigation -->
+        <nav class="feature-nav" aria-label="Feature navigation">
+            <a href="feature1.html">Feature 1 – Income &amp; Savings</a>
+            <a href="feature2.html">Feature 2 – Budget Calculator</a>
+            <a href="feature3.html" class="active">Feature 3 – Financial News</a>
+        </nav>
+
+        <h2 class="section-title">Feature 3: Financial News Relevant to You</h2>
+        <p style="font-family: Arial, sans-serif; font-size: 0.93rem; color: #444; margin-bottom: 20px;">
+            Stay informed with headlines on interest rates, housing prices, wages, and market trends
+            — selected to help you make smarter financial decisions.
+        </p>
+
+        <!-- TWO COLUMN NEWS LAYOUT (stacks on mobile) -->
+        <div class="news-two-col">
+
+            <!-- LEFT COLUMN -->
+            <div>
+                <!-- INTEREST RATES -->
+                <div class="news-section">
+                    <div class="topic-heading">&#128200; Interest Rates</div>
+                    <div class="news-item">
+                        <div class="news-headline">Fed Holds Rates Steady for Third Straight Meeting</div>
+                        <div class="news-desc">The Federal Reserve voted to keep benchmark rates unchanged, citing mixed signals on inflation and employment.</div>
+                        <div class="news-source">Reuters &mdash; March 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">Mortgage Rates Dip Below 6.5% for First Time in a Year</div>
+                        <div class="news-desc">Home loan rates have eased slightly, offering some relief to buyers who have been priced out of the market.</div>
+                        <div class="news-source">CNBC &mdash; February 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">High-Yield Savings Accounts Still Paying Over 4%</div>
+                        <div class="news-desc">Online banks continue to offer competitive rates — a great time to grow your emergency fund.</div>
+                        <div class="news-source">Bankrate &mdash; March 2026</div>
+                    </div>
+                </div>
+
+                <!-- WAGES -->
+                <div class="news-section">
+                    <div class="topic-heading">&#128188; Wages &amp; Employment</div>
+                    <div class="news-item">
+                        <div class="news-headline">Minimum Wage Increases Take Effect in 12 States</div>
+                        <div class="news-desc">Several states raised their minimum wages at the start of the year, with some now exceeding $16 per hour.</div>
+                        <div class="news-source">AP News &mdash; January 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">Tech Sector Sees Wage Growth Slow After Years of Gains</div>
+                        <div class="news-desc">Technology workers are seeing smaller salary increases compared to the boom years of 2021–2023.</div>
+                        <div class="news-source">Bloomberg &mdash; February 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">Job Market Remains Strong — Unemployment Stays at 3.9%</div>
+                        <div class="news-desc">Steady hiring in healthcare, construction, and retail keeps the labor market resilient.</div>
+                        <div class="news-source">Bureau of Labor Statistics &mdash; March 2026</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div>
+                <!-- HOUSING -->
+                <div class="news-section">
+                    <div class="topic-heading">&#127968; Housing Prices</div>
+                    <div class="news-item">
+                        <div class="news-headline">Home Prices Rose 4.2% Year-Over-Year in Major Cities</div>
+                        <div class="news-desc">Despite cooling demand, limited inventory is keeping prices elevated across most metro areas.</div>
+                        <div class="news-source">Zillow &mdash; March 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">Rental Prices Begin to Level Off in Southern Cities</div>
+                        <div class="news-desc">Cities like Austin and Nashville are seeing rent stabilization after several years of rapid increases.</div>
+                        <div class="news-source">Wall Street Journal &mdash; February 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">First-Time Homebuyer Programs Expand in 8 New States</div>
+                        <div class="news-desc">Down payment assistance and tax credits are now available to more buyers than ever before.</div>
+                        <div class="news-source">HUD.gov &mdash; January 2026</div>
+                    </div>
+                </div>
+
+                <!-- MARKETS -->
+                <div class="news-section">
+                    <div class="topic-heading">&#128185; Stock Market</div>
+                    <div class="news-item">
+                        <div class="news-headline">S&amp;P 500 Closes at Record High on Strong Earnings</div>
+                        <div class="news-desc">Major index hits an all-time high as retail and energy companies post better-than-expected quarterly profits.</div>
+                        <div class="news-source">MarketWatch &mdash; March 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">401(k) Contribution Limits Raised for 2026</div>
+                        <div class="news-desc">The IRS increased the annual 401(k) contribution limit to $24,500, giving workers more room to save for retirement.</div>
+                        <div class="news-source">IRS.gov &mdash; January 2026</div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-headline">Index Funds Continue to Outperform Actively Managed Funds</div>
+                        <div class="news-desc">Low-cost index funds remain the top performer for long-term retail investors over any 10-year period.</div>
+                        <div class="news-source">Morningstar &mdash; February 2026</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <img src="images/bee-logo.svg" alt="Bee Logo" style="width: 36px;">
+            <div class="footer-social"><span>𝕏</span><span>&#9711;</span><span>&#9654;</span><span>in</span></div>
+        </div>
+        <div class="footer-col">
+            <h4>Our Team</h4>
+            <ul><li>Aria Bennett</li><li>Mateo Alvarez</li><li>Jasper Cole</li><li>Miles Donovan</li><li>Rowan Mitchell</li><li>Ethan Brooks</li><li>Julian Park</li></ul>
+        </div>
+        <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="feature1.html">Income &amp; Savings</a></li>
+                <li><a href="feature2.html">Budget Calculator</a></li>
+                <li><a href="feature3.html">Financial News</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Resources</h4>
+            <ul><li>Blog</li><li>Best Practices</li><li>Support</li><li>Developers</li><li>Resource Library</li></ul>
+        </div>
+        <a href="contact.html" class="footer-contact-btn">CONTACT</a>
+    </footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

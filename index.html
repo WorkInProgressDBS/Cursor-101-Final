@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Page:    index.html (Home Page)
+        Author:  David Smith
+        Course:  Web Design
+        Date:    March 2026
+        Desc:    Home page for "Finance Done The Right Way" website.
+                 Refactored for mobile responsiveness (iPhone & Android).
+    -->
+    <meta charset="UTF-8">
+    <!-- viewport: width=device-width ensures correct scaling on all phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <!-- viewport-fit=cover supports iPhone notch / Dynamic Island safe areas -->
+    <meta name="theme-color" content="#1a4fa3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <!-- theme-color tints the browser chrome on Android Chrome -->
+    <title>Finance Done The Right Way – Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+        <img src="images/bee-logo.svg" alt="Finance Done The Right Way Bee Logo" class="logo">
+        <div class="header-text">
+            <div class="header-title">Finance Done The Right Way</div>
+            <div class="header-subtitle">Gotham &nbsp;|&nbsp; BY DAVID SMITH</div>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span class="nav-toggle-icon-open" aria-hidden="true">☰</span>
+            <span class="nav-toggle-icon-close" aria-hidden="true">✕</span>
+        </button>
+    </header>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html"    class="nav-btn">Home</a>
+        <a href="feature1.html" class="nav-btn">Feature Page</a>
+        <a href="contact.html"  class="nav-btn">Contact Us</a>
+    </nav>
+
+    <!-- ========== HERO BANNER IMAGE ========== -->
+    <div class="hero-banner">
+        <img src="images/hero-banner.svg" alt="We Are Always Happy To Serve You">
+    </div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <div class="page-content ethics-section">
+        <div class="two-col">
+
+            <div class="col">
+                <h2>Company Ethics</h2>
+                <p>
+                    We believe managing someone's wealth is both a privilege and a responsibility.
+                    We operate with integrity, transparency, and accountability in every decision,
+                    always putting our clients' best interests first. As fiduciaries, we provide
+                    clear guidance, fully disclose fees and risks, and avoid conflicts of interest.
+                    We prioritize disciplined risk management and strong data protection to safeguard
+                    both financial assets and personal information. Through ethical leadership and
+                    responsible stewardship, we are committed to protecting and growing the wealth
+                    entrusted to us.
+                </p>
+            </div>
+
+            <div class="col">
+                <h2>Call to Action</h2>
+                <p>
+                    Our app makes managing your money simple today while helping you plan for
+                    tomorrow. Start by easily tracking income, monitoring expenses, and visualizing
+                    your spending with clear, intuitive charts. As you build confidence, the app
+                    grows with you — introducing savings goals, smart insights, and retirement
+                    planning tools. From budgeting basics to long-term wealth building, we're here
+                    to support every step of your financial journey.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section-spacer" aria-hidden="true"></div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <img src="images/bee-logo.svg" alt="Bee Logo" style="width: 36px;">
+            <div class="footer-social">
+                <span>𝕏</span><span>&#9711;</span><span>&#9654;</span><span>in</span>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Our Team</h4>
+            <ul>
+                <li>Aria Bennett</li><li>Mateo Alvarez</li><li>Jasper Cole</li>
+                <li>Miles Donovan</li><li>Rowan Mitchell</li><li>Ethan Brooks</li><li>Julian Park</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="feature1.html">Income &amp; Savings</a></li>
+                <li><a href="feature2.html">Budget Calculator</a></li>
+                <li><a href="feature3.html">Financial News</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+                <li>Blog</li><li>Best Practices</li><li>Support</li>
+                <li>Developers</li><li>Resource Library</li>
+            </ul>
+        </div>
+
+        <a href="contact.html" class="footer-contact-btn">CONTACT</a>
+    </footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Page:    feature1.html (Feature 1 – Income & Savings)
+        Author:  David Smith
+        Course:  Web Design
+        Date:    March 2026
+        Desc:    Bar chart and data table – mobile responsive refactor.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a4fa3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>Feature 1 – Income &amp; Savings | Finance Done The Right Way</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+        <img src="images/bee-logo.svg" alt="Bee Logo" class="logo">
+        <div class="header-text">
+            <div class="header-title">Finance Done The Right Way</div>
+            <div class="header-subtitle">Gotham &nbsp;|&nbsp; BY DAVID SMITH</div>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+            <span class="nav-toggle-icon-open" aria-hidden="true">☰</span>
+            <span class="nav-toggle-icon-close" aria-hidden="true">✕</span>
+        </button>
+    </header>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html"    class="nav-btn">Home</a>
+        <a href="feature1.html" class="nav-btn">Feature Page</a>
+        <a href="contact.html"  class="nav-btn">Contact Us</a>
+    </nav>
+
+    <!-- ========== PAGE CONTENT ========== -->
+    <div class="page-content">
+
+        <!-- Feature sub-navigation -->
+        <nav class="feature-nav" aria-label="Feature navigation">
+            <a href="feature1.html" class="active">Feature 1 – Income &amp; Savings</a>
+            <a href="feature2.html">Feature 2 – Budget Calculator</a>
+            <a href="feature3.html">Feature 3 – Financial News</a>
+        </nav>
+
+        <h2 class="section-title">Feature 1: Monthly Income, Savings &amp; Debt Breakdown</h2>
+        <p style="font-family: Arial, sans-serif; font-size: 0.93rem; color: #444; margin-bottom: 22px;">
+            This chart visualizes monthly income sources, savings allocation, and debt breakdown
+            across three years. Use this to track how your financial picture changes over time.
+        </p>
+
+        <!-- LEGEND -->
+        <div class="legend">
+            <div class="legend-item"><span class="legend-dot bar-fill-income"></span>  Monthly Income</div>
+            <div class="legend-item"><span class="legend-dot bar-fill-savings"></span> Savings</div>
+            <div class="legend-item"><span class="legend-dot bar-fill-debt"></span>    Debt Payments</div>
+        </div>
+
+        <!-- CSS BAR CHART -->
+        <div>
+            <!-- 2020 -->
+            <div class="bar-row">
+                <span class="year-label">2020</span>
+                <span class="bar-label">Income</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-income" style="width:72%;"></div></div>
+                <span class="bar-value">$36,000</span>
+            </div>
+            <div class="bar-row">
+                <span class="year-label"></span>
+                <span class="bar-label">Savings</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-savings" style="width:48%;"></div></div>
+                <span class="bar-value">$24,000</span>
+            </div>
+            <div class="bar-row">
+                <span class="year-label"></span>
+                <span class="bar-label">Debt</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-debt" style="width:21%;"></div></div>
+                <span class="bar-value">$10,500</span>
+            </div>
+
+            <hr class="year-divider">
+
+            <!-- 2021 -->
+            <div class="bar-row">
+                <span class="year-label">2021</span>
+                <span class="bar-label">Income</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-income" style="width:80%;"></div></div>
+                <span class="bar-value">$40,000</span>
+            </div>
+            <div class="bar-row">
+                <span class="year-label"></span>
+                <span class="bar-label">Savings</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-savings" style="width:55%;"></div></div>
+                <span class="bar-value">$27,500</span>
+            </div>
+            <div class="bar-row">
+                <span class="year-label"></span>
+                <span class="bar-label">Debt</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-debt" style="width:18%;"></div></div>
+                <span class="bar-value">$9,000</span>
+            </div>
+
+            <hr class="year-divider">
+
+            <!-- 2022 -->
+            <div class="bar-row">
+                <span class="year-label">2022</span>
+                <span class="bar-label">Income</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-income" style="width:90%;"></div></div>
+                <span class="bar-value">$45,000</span>
+            </div>
+            <div class="bar-row">
+                <span class="year-label"></span>
+                <span class="bar-label">Savings</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-savings" style="width:62%;"></div></div>
+                <span class="bar-value">$31,000</span>
+            </div>
+            <div class="bar-row">
+                <span class="year-label"></span>
+                <span class="bar-label">Debt</span>
+                <div class="bar-track"><div class="bar-fill bar-fill-debt" style="width:14%;"></div></div>
+                <span class="bar-value">$7,000</span>
+            </div>
+        </div>
+
+        <!-- DATA TABLE — wrapped for horizontal scroll on small phones -->
+        <h3 style="font-family:Arial,sans-serif; font-size:1rem; margin: 24px 0 8px; color:#333;">Full Breakdown Table</h3>
+        <div class="table-scroll-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>2020</th>
+                        <th>2021</th>
+                        <th>2022</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Salary</td>              <td>$30,000</td><td>$34,000</td><td>$38,000</td></tr>
+                    <tr><td>Freelance</td>           <td>$4,000</td> <td>$4,500</td> <td>$5,000</td></tr>
+                    <tr><td>Other Income</td>        <td>$2,000</td> <td>$1,500</td> <td>$2,000</td></tr>
+                    <tr><td><strong>Total Income</strong></td><td><strong>$36,000</strong></td><td><strong>$40,000</strong></td><td><strong>$45,000</strong></td></tr>
+                    <tr><td>Roth IRA</td>            <td>$6,000</td> <td>$6,500</td> <td>$7,000</td></tr>
+                    <tr><td>Emergency Fund</td>      <td>$5,000</td> <td>$6,000</td> <td>$7,500</td></tr>
+                    <tr><td>Italy Trip Fund</td>     <td>$3,000</td> <td>$3,500</td> <td>$4,000</td></tr>
+                    <tr><td><strong>Total Savings</strong></td><td><strong>$24,000</strong></td><td><strong>$27,500</strong></td><td><strong>$31,000</strong></td></tr>
+                    <tr><td>Car Note</td>            <td>$4,800</td> <td>$4,800</td> <td>$4,200</td></tr>
+                    <tr><td>Student Loans</td>       <td>$3,600</td> <td>$2,400</td> <td>$1,800</td></tr>
+                    <tr><td>Credit Card</td>         <td>$2,100</td> <td>$1,800</td> <td>$1,000</td></tr>
+                    <tr><td><strong>Total Debt</strong></td><td><strong>$10,500</strong></td><td><strong>$9,000</strong></td><td><strong>$7,000</strong></td></tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <img src="images/bee-logo.svg" alt="Bee Logo" style="width: 36px;">
+            <div class="footer-social"><span>𝕏</span><span>&#9711;</span><span>&#9654;</span><span>in</span></div>
+        </div>
+        <div class="footer-col">
+            <h4>Our Team</h4>
+            <ul><li>Aria Bennett</li><li>Mateo Alvarez</li><li>Jasper Cole</li><li>Miles Donovan</li><li>Rowan Mitchell</li><li>Ethan Brooks</li><li>Julian Park</li></ul>
+        </div>
+        <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="feature1.html">Income &amp; Savings</a></li>
+                <li><a href="feature2.html">Budget Calculator</a></li>
+                <li><a href="feature3.html">Financial News</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Resources</h4>
+            <ul><li>Blog</li><li>Best Practices</li><li>Support</li><li>Developers</li><li>Resource Library</li></ul>
+        </div>
+        <a href="contact.html" class="footer-contact-btn">CONTACT</a>
+    </footer>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
